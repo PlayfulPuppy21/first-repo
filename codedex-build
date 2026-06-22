@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liho Tea</title>
+</head>
+
+<body>
+  <header>
+    <img
+      id="header-img"
+      src="https://www.313somerset.com.sg/contentassets/39bf78b313af4c25acfb05e243b2b4d7/2500-x-2500.jpg?width=300&height=400&upscale=false&mode=max&quality=80"
+      alt="Picture of Liho tea logo"
+      width="300"
+    >
+
+    <h1>Liho Tea</h1><hr style="width: 95%;"/>
+
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#order-form">Order Form</a><br></br><hr style="width: 95%;"/>
+    </nav>
+  </header>
+
+  <main>
+    <section id="menu">
+      <h2>Menu</h2>
+
+      <article>
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8YCDYiOfpty0r8MsaMlIDS5kI0a19r1R0-w&s"
+          alt="Classic brown Sugar Boba Tea"
+          width="200"
+        >
+        <h3>Classic Brown Sugar Boba Tea</h3>
+        <p>
+          Brown Sugar Pearls In Classic Milk Tea
+          <em>Price: $3.50</em>
+        </p>
+      </article>
+       <br></br><hr style="width: 95%;"/>
+      <article>
+        <img
+          src="https://shutterandmint.com/wp-content/uploads/2024/01/earl-grey-milk-tea-hero-image-500x500.jpg"
+          alt="Earl Grey Milk Tea"
+          width="200"
+        >
+        <h3>Earl Grey Milk Tea with Pearls</h3>
+        <p>
+          Earl Grey Milk Tea with Brown Sugar Pearls
+          <em>Price: £4.20</em>
+        </p>
+      </article>
+        <br></br><hr style="width: 95%;"/>
+      <article>
+        <img
+          src="https://cdn11.bigcommerce.com/s-t08dknu6/images/stencil/1280x1280/products/84/3279/Strawberry_Popping_Boba__01247.1781685116.jpg?c=2"
+          alt="Strawberry Tea With Popping Boba"
+          width="200"
+        >
+        <h3>Strawberry Tea With Popping Boba</h3>
+        <p>
+          Ice Cold Strawberry Tea with Strawberry Popping Boba  <br>
+          <em>Price: £3.60</em>
+        </p>
+      </article>
+      <br></br><hr style="width: 95%;"/>
+    </section>
+
+    <section id="order-form">
+      <h2>Place Your Order</h2>
+
+      <form>
+        <label for="No.1">Classic Brown Sugar Boba Tea:</label>
+        <input type="number" id="No.1" name="No.1" min="0" value="0">
+        <br><br>
+
+        <label for="No.2">Earl Grey Milk Tea with Pearls:</label>
+        <input type="number" id="No.2" name="No.2" min="0" value="0">
+        <br><br>
+
+        <label for="No.3">Strawberry Tea With Popping Boba:</label>
+        <input type="number" id="No.3" name="No.3" min="0" value="0">
+        <br><br>
+
+        <p>Choose a size:</p>
+
+        <input type="radio" id="big" name="side" value="big">
+        <label for="big">Big</label>
+        <br>
+
+        <input type="radio" id="Medium" name="side" value="Medium">
+        <label for="miso-soup">Medium</label>
+        <br>
+
+        <input type="radio" id="Small" name="side" value="Small">
+        <label for="Small">Small</label>
+        <br><br>
+
+        <p>Toppings:</p>
+
+        <input type="checkbox" id="extra-boba" name="add-on" value="extra-boba">
+        <label for="extra-boba">Extra Boba</label>
+        <br>
+
+        <input type="checkbox" id="less-ice" name="add-on" value="less-ice">
+        <label for="less-ice">Less Ice</label>
+        <br>
+
+        <input type="checkbox" id="less-sugar" name="add-on" value="less-sugar">
+        <label for="less-sugar">Less Sugar</label>
+        <br><br>
+
+        <label for="special-requests">Special requests:</label>
+        <br>
+        <textarea
+          id="special-requests"
+          name="special-requests"
+          rows="5"
+          cols="40"
+          placeholder="Tell us about allergies, or anything else."
+        ></textarea>
+        <br><br>
+
+        <input type="submit" value="Go To Checkout">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with love by Nilani</p>
+  </footer>
+</body>
+</html>
